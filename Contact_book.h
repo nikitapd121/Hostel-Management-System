@@ -42,7 +42,7 @@ class ContactBook{
 		        newer->phone_number=number;
 	
 		        newer->next=NULL;
-		        newer->prev==NULL;
+		        newer->prev=NULL;
 		        head=newer;
 		        
 		        cout<<"  Contact Added"<<endl;

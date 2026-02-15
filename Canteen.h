@@ -35,7 +35,7 @@ struct NODE *head_s;
 //taila = tail of Admin
 
 //Start of Function that create a Doubly Linked List of Admin
-struct NODE* createadmin(struct NODE *head,int data, char foodname[25], float price){
+struct NODE* createadmin(struct NODE *head,int data, const char foodname[], float price){
     newnode = new NODE;
     newnode->data = data;
     newnode->price = price;

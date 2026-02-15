@@ -1,5 +1,5 @@
 //Assalamoalikum For Log-in 	
-//Username : Mustafa
+//Username : Nikita
 //password : 1234 
 
 //===================== Start of Header Files ================
@@ -14,8 +14,8 @@
 #include <conio.h>
 #include<windows.h>
 #include <malloc.h>
-#include "Libary Student.h"
-#include "libary Admin.h"
+#include "LibraryStudent.h"
+#include "LibraryAdmin.h"
 #include "Employ.h"
 #include "Contact_book.h"
 #include "Canteen.h"
@@ -72,7 +72,7 @@ void mainpage(){
   cout<<endl<<endl<<endl;
   printf("\t\t\t\t");
   printf("Prepared By    :");
-  printf("  Syed Mustafa Hassan");
+  printf("  Nikita Prasad");
   printf("\n\n");
   printf("\t\t\t\t");
   printf("Mini Project   :");
@@ -108,7 +108,7 @@ void  logscreen(){
     printf("\t\t\t\t\t");
     printf("Password: ");
     scanf("%s",password);
-    if(strcmp(username,"Mustafa")==0 && strcmp(password,"1234")==0)
+    if(strcmp(username,"Nikita")==0 && strcmp(password,"1234")==0)
       {
         printf("\n\n");
         printf("\t\t\t\t");
@@ -175,8 +175,7 @@ void adminlogin(){
 		}
 		case 3:{
 			system("cls");
-			employ e;
-			e.Employmain();
+			Employmain();
 			break;
 		}
 		case 4:{
